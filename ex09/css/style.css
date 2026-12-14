@@ -1,0 +1,80 @@
+:root{
+    --xanh: #1565C0;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: #eef3fb;
+}
+.the-cv{
+    width: 860px;
+    max-width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    margin: 32px auto;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.cot-trai{
+    background: linear-gradient(180deg, var(--xanh), #0d3f7a);
+    color: #FFFFFF;
+    padding: 28px 22px;
+    text-align: center;
+}
+
+.avatar{
+    width: 110px;
+    height: 110px;
+    background: #FFFFFF;
+    color: var(--xanh);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.cot-trai h1{
+    font-size: 20px;
+}
+
+.cot-trai ul{
+    text-align: left;
+    list-style: none;
+    padding: 0;
+}
+
+.cot-phai h3{
+    color: var(--xanh);
+    border-bottom: 2px solid #e3ebf5;
+    padding-bottom: 6px;
+}
+
+.cot-phai ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+}
+
+.cot-phai li{
+    background: #e3f2fd;
+    padding: 5px 14px;
+    border-radius: 999px;
+}
+
+.cot-phai{
+    background: #FFFFFF;
+    padding: 8px 30px;
+}
+
+@media (max-width: 700px){
+    .the-cv{
+        grid-template-columns: 1fr;
+    }
+}
