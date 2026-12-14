@@ -1,0 +1,25 @@
+# CSE122 - Phát triển ứng dụng Web cơ bản
+
+- Họ tên: Nguyễn Đình Trọng
+- Mã sinh viên: 2551261092
+- Lớp: CSE122-67TTNT02
+
+## Cấu trúc
+
+Mỗi bài tập nằm trong một thư mục `exNN` (ex01, ex02, ...):
+
+```
+exNN/
+├── index.html
+└── css/
+    └── style.css
+```
+
+## Danh sách bài
+
+- ex01 - ex08: các bài HTML5 và CSS cơ bản.
+- ex09: Trang hồ sơ cá nhân trực tuyến (CV Online), bố cục 2 cột bằng CSS Grid, avatar chữ tròn và thẻ kỹ năng dạng viên thuốc.
+
+## Xem bài
+
+Mở `exNN/index.html` bằng trình duyệt.
