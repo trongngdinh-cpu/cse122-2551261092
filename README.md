@@ -24,3 +24,7 @@ exNN/
 ## Xem bài
 
 Mở `exNN/index.html` bằng trình duyệt.
+
+## Ảnh chụp màn hình
+
+![Bài 10 - Form liên hệ](screenshots/ex10.png)
