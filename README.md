@@ -19,6 +19,7 @@ exNN/
 
 - ex01 - ex08: các bài HTML5 và CSS cơ bản.
 - ex09: Trang hồ sơ cá nhân trực tuyến (CV Online), bố cục 2 cột bằng CSS Grid, avatar chữ tròn và thẻ kỹ năng dạng viên thuốc.
+- ex10: Form liên hệ HTML5, bố cục 2 cột bằng CSS Grid, label gắn với ô nhập qua for và id, có responsive.
 
 ## Xem bài
 
