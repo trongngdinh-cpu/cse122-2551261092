@@ -1,0 +1,11 @@
+# He dieu hanh
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Khac
+node_modules/
+*.log
