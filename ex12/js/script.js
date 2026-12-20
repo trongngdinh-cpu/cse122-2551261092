@@ -22,16 +22,8 @@ formLich.addEventListener("submit", (event) => {
     const nam = Number(oNam.value);
     const ngayThang = new Date(nam, thang - 1, ngay);
 
-    if (ngayThang.getDate() !== ngay) {
-        oNgay.setCustomValidity(`Tháng ${thang}/${nam} không có ngày ${ngay}.`);
-        oNgay.reportValidity();
-        return;
-    }
-
     toLich.querySelector(".nam").textContent = nam;
     toLich.querySelector(".thang").textContent = `Tháng ${thang}`;
     toLich.querySelector(".ngay").textContent = ngay;
     toLich.querySelector(".thu").textContent = dinhDangThu.format(ngayThang);
 });
-
-formLich.addEventListener("input", () => oNgay.setCustomValidity(""));
