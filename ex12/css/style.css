@@ -4,7 +4,6 @@
     --color-white: #FFFFFF;
     --color-border: #ccc;
     --color-button: #546E7A;
-    --color-page: #e8eef5;
 }
 
 * {
@@ -15,12 +14,11 @@ body {
     margin: 0;
     padding: 30px 12px;
     font-family: Arial, Helvetica, sans-serif;
-    background: var(--color-page) url("../images/Nen.gif") repeat;
+    background: url("../images/Nen.gif") repeat;
 }
 
 .khung-bai {
     width: 420px;
-    max-width: 100%;
     margin: 0 auto;
     padding: 20px;
     text-align: center;
@@ -104,29 +102,4 @@ body {
     border: none;
     border-radius: 4px;
     cursor: pointer;
-    transition: background 0.2s;
-}
-
-#form-lich button:hover {
-    background: var(--color-blue);
-}
-
-#form-lich input:focus-visible,
-#form-lich button:focus-visible {
-    outline: 2px solid var(--color-blue);
-    outline-offset: 2px;
-}
-
-@media (max-width: 480px) {
-    .khung-bai {
-        padding: 14px;
-    }
-
-    #form-lich {
-        flex-wrap: wrap;
-    }
-
-    #form-lich button {
-        width: 100%;
-    }
 }
