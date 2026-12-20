@@ -1,0 +1,83 @@
+:root {
+    --color-page: #F0F1F5;
+    --color-clock: #000000;
+    --color-card: #FFFFFF;
+    --color-greeting: #C62828;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 12px;
+    background: var(--color-page);
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+main {
+    width: 380px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.clock {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    padding: 20px 12px;
+    background: var(--color-clock);
+    border-radius: 10px;
+}
+
+.clock img {
+    height: auto;
+}
+
+.digit {
+    width: 40px;
+}
+
+.colon {
+    width: 20px;
+}
+
+.greeting {
+    margin: 30px 20px 0;
+    padding: 16px;
+    color: var(--color-greeting);
+    font-family: "Times New Roman", serif;
+    font-size: 36px;
+    text-align: center;
+    background: var(--color-card);
+    border-radius: 10px;
+}
+
+@media (max-width: 420px) {
+    .clock {
+        gap: 4px;
+        padding: 16px 8px;
+    }
+
+    .digit {
+        width: 30px;
+    }
+
+    .colon {
+        width: 15px;
+    }
+
+    .greeting {
+        margin: 20px 0 0;
+        font-size: 28px;
+    }
+}
