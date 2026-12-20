@@ -15,7 +15,6 @@ body {
     margin: 0;
     padding: 30px 12px;
     font-family: Arial, Helvetica, sans-serif;
-    /* Màu nền hiện thay khi ảnh chưa tải được */
     background: var(--color-page) url("../images/Nen.gif") repeat;
 }
 
@@ -30,7 +29,6 @@ body {
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
 }
 
-/* Tờ lịch bloc */
 .to-lich {
     padding: 16px;
     font-family: "Times New Roman", serif;
@@ -39,7 +37,6 @@ body {
     border-radius: 8px;
 }
 
-/* Georgia hiển thị lỗi dấu tiếng Việt nên chỉ dùng cho số */
 .nam,
 .ngay {
     font-family: Georgia, serif;
@@ -63,7 +60,6 @@ body {
     line-height: 1.1;
 }
 
-/* Lời chào */
 .chao {
     margin: 16px 0;
     color: var(--color-red);
@@ -72,7 +68,6 @@ body {
     font-style: italic;
 }
 
-/* Biểu mẫu tra cứu */
 #form-lich {
     display: flex;
     gap: 10px;
@@ -122,7 +117,6 @@ body {
     outline-offset: 2px;
 }
 
-/* Màn hình nhỏ: nút xuống dòng riêng */
 @media (max-width: 480px) {
     .khung-bai {
         padding: 14px;
