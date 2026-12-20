@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phòng thí nghiệm hiệu ứng ảnh</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="visually-hidden">
+    <h1>Phòng thí nghiệm hiệu ứng ảnh với CSS3 và SVG Filter</h1>
+  </header>
+
+  <main>
+    <section class="khung-anh" aria-label="Ảnh trưng bày">
+      <img src="images/hoahong.gif" alt="Hoa hồng" width="335" height="597">
+      <p>Special For You</p>
+    </section>
+
+    <form class="thanh-nut" role="radiogroup" aria-label="Chọn hiệu ứng ảnh">
+      <label><input type="radio" name="effect" value="gray" checked>Gray</label>
+      <label><input type="radio" name="effect" value="xray">Xray</label>
+      <label><input type="radio" name="effect" value="invert">Invert</label>
+      <label><input type="radio" name="effect" value="fliph">FlipH</label>
+      <label><input type="radio" name="effect" value="flipv">FlipV</label>
+      <label><input type="radio" name="effect" value="glow">Glow</label>
+      <label><input type="radio" name="effect" value="shadow">Shadow</label>
+      <label><input type="radio" name="effect" value="bold-shadow">Bold Shadow</label>
+      <label><input type="radio" name="effect" value="dropshadow">DropShadow</label>
+      <label><input type="radio" name="effect" value="blur">Blur</label>
+      <label><input type="radio" name="effect" value="wave">Wave</label>
+      <label><input type="radio" name="effect" value="mask">Mask</label>
+      <label><input type="radio" name="effect" value="alpha">Alpha</label>
+    </form>
+  </main>
+
+  <svg class="visually-hidden" aria-hidden="true">
+    <filter id="song" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.002 0.025" numOctaves="1" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="50" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+</body>
+</html>

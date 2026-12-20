@@ -1,0 +1,185 @@
+@property --mask-radius {
+    syntax: "<percentage>";
+    inherits: false;
+    initial-value: 100%;
+}
+
+:root {
+    --color-page: #05090c;
+    --color-panel: #1c2226;
+    --color-panel-border: #343c42;
+    --color-text: #FFFFFF;
+    --color-active: #0d6efd;
+    --gold: linear-gradient(90deg, #f7e08b, #d4af37, #fff3b0, #b8860b);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px 12px;
+    color: var(--color-text);
+    font-family: Arial, sans-serif;
+    background: var(--color-page);
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+main {
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.khung-anh {
+    width: 380px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 24px;
+    text-align: center;
+    background: var(--color-panel);
+    border-radius: 12px;
+}
+
+.khung-anh img {
+    --gray: 0;
+    --invert: 0;
+    --blur: 0px;
+    --opacity: 1;
+    --shadow: 0 0 0 transparent;
+    display: block;
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    filter: grayscale(var(--gray)) invert(var(--invert)) blur(var(--blur)) opacity(var(--opacity)) drop-shadow(var(--shadow));
+    transform: scaleX(1) scaleY(1);
+    transition: filter 0.5s, transform 0.5s, --mask-radius 0.5s;
+}
+
+.khung-anh p {
+    display: inline-block;
+    margin: 20px 0 0;
+    padding: 0 4px;
+    color: transparent;
+    font-size: 28px;
+    font-style: italic;
+    background: var(--gold);
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+.thanh-nut {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.thanh-nut label {
+    position: relative;
+    padding: 9px 14px;
+    font-size: 15px;
+    background: var(--color-panel);
+    border: 1px solid var(--color-panel-border);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.thanh-nut input {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.thanh-nut label:hover {
+    background: var(--color-panel-border);
+}
+
+.thanh-nut label:has(:checked) {
+    background: var(--color-active);
+    border-color: var(--color-active);
+}
+
+.thanh-nut label:has(:focus-visible) {
+    outline: 2px solid var(--color-text);
+    outline-offset: 2px;
+}
+
+main:has([value="gray"]:checked) img {
+    --gray: 1;
+}
+
+main:has([value="xray"]:checked) img {
+    --gray: 1;
+    --invert: 1;
+}
+
+main:has([value="invert"]:checked) img {
+    --invert: 1;
+}
+
+main:has([value="fliph"]:checked) img {
+    transform: scaleX(-1) scaleY(1);
+}
+
+main:has([value="flipv"]:checked) img {
+    transform: scaleX(1) scaleY(-1);
+}
+
+main:has([value="glow"]:checked) img {
+    --shadow: 0 0 14px #ffd54f;
+}
+
+main:has([value="shadow"]:checked) img {
+    --shadow: 6px 6px 6px #8d99a3;
+}
+
+main:has([value="bold-shadow"]:checked) img {
+    --shadow: 12px 12px 8px #dbe4ea;
+}
+
+main:has([value="dropshadow"]:checked) img {
+    --shadow: 10px 10px 0 #c2185b;
+}
+
+main:has([value="blur"]:checked) img {
+    --blur: 5px;
+}
+
+main:has([value="wave"]:checked) img {
+    filter: url("#song");
+}
+
+main:has([value="mask"]:checked) img {
+    --mask-radius: 50%;
+    -webkit-mask-image: radial-gradient(closest-side, #000 var(--mask-radius), transparent calc(var(--mask-radius) + 50%));
+    mask-image: radial-gradient(closest-side, #000 var(--mask-radius), transparent calc(var(--mask-radius) + 50%));
+}
+
+main:has([value="alpha"]:checked) img {
+    --opacity: 0.35;
+}
+
+@media (max-width: 480px) {
+    .khung-anh {
+        padding: 20px 16px;
+    }
+
+    .thanh-nut label {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+}
