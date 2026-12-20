@@ -1,0 +1,138 @@
+:root {
+    --color-red: #C62828;
+    --color-blue: #1565C0;
+    --color-white: #FFFFFF;
+    --color-border: #ccc;
+    --color-button: #546E7A;
+    --color-page: #e8eef5;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    /* Màu nền hiện thay khi ảnh chưa tải được */
+    background: var(--color-page) url("../images/Nen.gif") repeat;
+}
+
+.khung-bai {
+    width: 420px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Tờ lịch bloc */
+.to-lich {
+    padding: 16px;
+    font-family: "Times New Roman", serif;
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+}
+
+/* Georgia hiển thị lỗi dấu tiếng Việt nên chỉ dùng cho số */
+.nam,
+.ngay {
+    font-family: Georgia, serif;
+}
+
+.nam {
+    color: var(--color-red);
+    font-size: 14px;
+}
+
+.thang,
+.thu {
+    color: var(--color-blue);
+    font-size: 18px;
+}
+
+.ngay {
+    color: var(--color-red);
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+/* Lời chào */
+.chao {
+    margin: 16px 0;
+    color: var(--color-red);
+    font-family: "Times New Roman", serif;
+    font-size: 17px;
+    font-style: italic;
+}
+
+/* Biểu mẫu tra cứu */
+#form-lich {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    border: 2px solid var(--color-blue);
+    border-radius: 8px;
+}
+
+#form-lich label {
+    flex: 1;
+    min-width: 0;
+    font-size: 14px;
+}
+
+#form-lich input {
+    display: block;
+    width: 100%;
+    margin-top: 4px;
+    padding: 6px 4px;
+    font: inherit;
+    text-align: center;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+}
+
+#form-lich button {
+    padding: 10px 14px;
+    font: inherit;
+    font-size: 14px;
+    color: var(--color-white);
+    background: var(--color-button);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#form-lich button:hover {
+    background: var(--color-blue);
+}
+
+#form-lich input:focus-visible,
+#form-lich button:focus-visible {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 2px;
+}
+
+/* Màn hình nhỏ: nút xuống dòng riêng */
+@media (max-width: 480px) {
+    .khung-bai {
+        padding: 14px;
+    }
+
+    #form-lich {
+        flex-wrap: wrap;
+    }
+
+    #form-lich button {
+        width: 100%;
+    }
+}
