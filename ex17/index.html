@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký tài khoản</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <form class="the-dk" id="register-form" novalidate>
+      <header>
+        <h1>Đăng ký tài khoản</h1>
+        <p>Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+      </header>
+
+      <div class="field">
+        <label for="fullname">Họ và tên</label>
+        <input type="text" id="fullname" name="fullname" autocomplete="name" aria-describedby="fullname-message" required>
+        <div class="tb" id="fullname-message" aria-live="polite"></div>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-message" required>
+        <div class="tb" id="email-message" aria-live="polite"></div>
+      </div>
+
+      <div class="field">
+        <label for="password">Mật khẩu</label>
+        <input type="password" id="password" name="password" autocomplete="new-password" aria-describedby="password-message" required>
+        <div class="tb" id="password-message" aria-live="polite"></div>
+      </div>
+
+      <div class="field">
+        <label for="confirm">Xác nhận mật khẩu</label>
+        <input type="password" id="confirm" name="confirm" autocomplete="new-password" aria-describedby="confirm-message" required>
+        <div class="tb" id="confirm-message" aria-live="polite"></div>
+      </div>
+
+      <button type="submit">Đăng ký</button>
+    </form>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

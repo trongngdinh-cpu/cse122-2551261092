@@ -1,0 +1,118 @@
+:root {
+    --color-page: #fff7ed;
+    --color-card: #FFFFFF;
+    --color-card-border: #fed7aa;
+    --color-primary: #c2410c;
+    --color-primary-dark: #9a3412;
+    --color-label: #334155;
+    --color-muted: #64748b;
+    --color-input-border: #cbd5e1;
+    --color-error: #dc2626;
+    --color-error-bg: #fef2f2;
+    --color-ok: #16a34a;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 12px;
+    font-family: Arial, sans-serif;
+    background: var(--color-page);
+}
+
+.the-dk {
+    width: 560px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 24px;
+    background: var(--color-card);
+    border: 1px solid var(--color-card-border);
+    border-radius: 12px;
+    box-shadow: 0 10px 26px rgba(194, 65, 12, 0.12);
+}
+
+h1 {
+    margin: 0;
+    color: var(--color-primary);
+    font-size: 24px;
+}
+
+header p {
+    margin: 4px 0 0;
+    color: var(--color-muted);
+    font-size: 14px;
+}
+
+.field {
+    margin-top: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--color-label);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 11px 14px;
+    font: inherit;
+    background: var(--color-card);
+    border: 2px solid var(--color-input-border);
+    border-radius: 8px;
+}
+
+input.loi {
+    background: var(--color-error-bg);
+    border: 2px solid var(--color-error);
+}
+
+input.ok {
+    background: var(--color-card);
+    border: 2px solid var(--color-ok);
+}
+
+.tb {
+    min-height: 18px;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+.tb.loi {
+    color: var(--color-error);
+}
+
+.tb.ok {
+    color: var(--color-ok);
+}
+
+button {
+    width: 100%;
+    margin-top: 16px;
+    padding: 12px;
+    color: var(--color-card);
+    font: inherit;
+    background: var(--color-primary);
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--color-primary-dark);
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 12px 8px;
+    }
+
+    .the-dk {
+        padding: 18px 14px;
+    }
+}
