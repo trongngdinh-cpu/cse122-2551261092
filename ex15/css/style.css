@@ -1,0 +1,130 @@
+:root {
+    --color-page: #e5e7eb;
+    --color-body: #111827;
+    --color-screen: #022c22;
+    --color-screen-text: #4ade80;
+    --color-error: #fca5a5;
+    --color-number: #25313f;
+    --color-operator: #0d6efd;
+    --color-clear: #dc2626;
+    --color-equal: #16a34a;
+    --color-key-text: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 12px;
+    font-family: Arial, sans-serif;
+    background: var(--color-page);
+}
+
+.an-tieu-de {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.may-tinh {
+    width: 320px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 18px;
+    background: var(--color-body);
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.man-hinh {
+    margin-bottom: 16px;
+    padding: 12px 14px;
+    color: var(--color-screen-text);
+    font-family: Consolas, monospace;
+    text-align: right;
+    overflow-wrap: anywhere;
+    background: var(--color-screen);
+    border-radius: 8px;
+}
+
+.phep-tinh {
+    min-height: 24px;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.ket-qua {
+    min-height: 42px;
+    font-size: 34px;
+    line-height: 42px;
+}
+
+.ket-qua.loi {
+    color: var(--color-error);
+    font-size: 18px;
+}
+
+.ban-phim {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.ban-phim button {
+    height: 52px;
+    padding: 0;
+    color: var(--color-key-text);
+    font: inherit;
+    font-size: 20px;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.ban-phim button:hover {
+    filter: brightness(1.15);
+}
+
+.ban-phim button:focus-visible {
+    outline: 2px solid var(--color-key-text);
+    outline-offset: 2px;
+}
+
+.ban-phim .nut-so {
+    background: var(--color-number);
+}
+
+.ban-phim .nut-phep {
+    background: var(--color-operator);
+}
+
+.ban-phim .nut-xoa {
+    background: var(--color-clear);
+}
+
+.ban-phim .nut-bang {
+    background: var(--color-equal);
+}
+
+.ban-phim .so-khong {
+    grid-column: span 2;
+}
+
+@media (max-width: 360px) {
+    body {
+        padding: 16px 8px;
+    }
+
+    .may-tinh {
+        padding: 14px;
+    }
+
+    .ban-phim {
+        gap: 8px;
+    }
+}
