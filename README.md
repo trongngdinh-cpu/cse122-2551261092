@@ -31,6 +31,8 @@ exNN/
 - ex16: Danh sách việc cần làm. Thêm, đánh dấu hoàn thành, xóa và tự đếm số việc còn lại từ một mảng trạng thái JavaScript, có responsive.
 - ex17: Form đăng ký tài khoản. JavaScript kiểm tra họ tên, email, mật khẩu và xác nhận mật khẩu ngay khi gõ và khi bấm Đăng ký, có responsive.
 - ex18: Bài viết "Bông điên điển", bố cục 2 cột bằng CSS Grid, chữ cái đầu phóng to bằng ::first-letter, danh sách 2 cột bằng columns, có responsive.
+- ex19: Trang địa danh "Mũi Né – Huyền bí và quyến rũ", bố cục ảnh trái chữ phải bằng CSS Grid, tiêu đề có bóng đổ kép, khung nội dung viền nét đứt, có responsive.
+- ex20: Phòng thí nghiệm 13 hiệu ứng ảnh bằng CSS filter, transform, mask và bộ lọc SVG, chuyển hiệu ứng bằng radio và :has() nên không cần JavaScript, có responsive.
 
 ## Cài đặt
 
@@ -62,6 +64,11 @@ Bài chỉ dùng HTML, CSS và JavaScript thuần, không cần cài thêm thư 
 
 ![Bài 18 - Bông điên điển](screenshots/ex18.png)
 
+![Bài 19 - Mũi Né](screenshots/ex19.png)
+
+![Bài 20 - Hiệu ứng ảnh](screenshots/ex20.png)
+
 ## Nguồn ảnh
 
 - ex18: [Sesbania javanica](https://commons.wikimedia.org/wiki/File:%E6%B2%BC%E7%94%9F%E7%94%B0%E8%8F%81_Sesbania_javanica_-%E9%A6%99%E6%B8%AF%E6%A2%85%E6%A8%B9%E5%9D%91%E5%85%AC%E5%9C%92_Mui_Shue_Hang_Park,_Hong_Kong-_%289213325435%29.jpg), tác giả 阿橋 HQ, giấy phép CC BY-SA 2.0.
+- ex19: [Vietnam, Mui Ne sand dunes](https://commons.wikimedia.org/wiki/File:Vietnam,_Mui_Ne_sand_dunes.jpg), tác giả Vyacheslav Argenberg, giấy phép CC BY 4.0.
