@@ -1,0 +1,130 @@
+:root {
+    --nen: #ffffff;
+    --chu: #0f172a;
+    --the: #f1f5f9;
+    --vien: #e2e8f0;
+    --nhan: #2563eb;
+}
+
+body.toi {
+    --nen: #0f172a;
+    --chu: #e2e8f0;
+    --the: #1e293b;
+    --vien: #334155;
+    --nhan: #60a5fa;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: var(--chu);
+    background: var(--nen);
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.khung {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.thanh-dau {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--vien);
+    transition: border-color 0.4s ease;
+}
+
+.thanh-dau h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.cong-gat {
+    position: relative;
+    flex-shrink: 0;
+    width: 64px;
+    height: 32px;
+    padding: 0;
+    border: none;
+    border-radius: 999px;
+    background: var(--vien);
+    cursor: pointer;
+    transition: background-color 0.4s ease;
+}
+
+.cong-gat::after {
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+    transition: transform 0.4s ease;
+}
+
+body.toi .cong-gat {
+    background: var(--nhan);
+}
+
+body.toi .cong-gat::after {
+    transform: translateX(32px);
+}
+
+.cong-gat:focus-visible {
+    outline: 3px solid var(--nhan);
+    outline-offset: 3px;
+}
+
+.luoi-the {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 24px 0;
+}
+
+.the {
+    padding: 20px;
+    border: 1px solid var(--vien);
+    border-radius: 12px;
+    background: var(--the);
+    transition: background-color 0.4s ease, border-color 0.4s ease;
+}
+
+.the h2 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    color: var(--nhan);
+    transition: color 0.4s ease;
+}
+
+.the p {
+    margin: 0;
+}
+
+.chan-trang {
+    padding-top: 16px;
+    border-top: 1px solid var(--vien);
+    transition: border-color 0.4s ease;
+}
+
+@media (max-width: 768px) {
+    .luoi-the {
+        grid-template-columns: 1fr;
+    }
+
+    .thanh-dau h1 {
+        font-size: 22px;
+    }
+}
