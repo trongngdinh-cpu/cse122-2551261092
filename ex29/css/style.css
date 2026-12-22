@@ -1,0 +1,8 @@
+.container {
+    padding-block: 1.5rem;
+}
+
+.table td,
+.table th {
+    white-space: nowrap;
+}
