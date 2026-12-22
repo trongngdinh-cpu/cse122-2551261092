@@ -33,10 +33,20 @@ exNN/
 - ex18: Bài viết "Bông điên điển", bố cục 2 cột bằng CSS Grid, chữ cái đầu phóng to bằng ::first-letter, danh sách 2 cột bằng columns, có responsive.
 - ex19: Trang địa danh "Mũi Né – Huyền bí và quyến rũ", bố cục ảnh trái chữ phải bằng CSS Grid, tiêu đề có bóng đổ kép, khung nội dung viền nét đứt, có responsive.
 - ex20: Phòng thí nghiệm 13 hiệu ứng ảnh bằng CSS filter, transform, mask và bộ lọc SVG, chuyển hiệu ứng bằng radio và :has() nên không cần JavaScript, có responsive.
+- ex21: Cổng thông tin 4 vùng (banner, menu, nội dung, quảng cáo) bằng grid-template-areas thay cho frameset, banner kết hợp màu nền và ảnh nền, menu dùng linear-gradient, có responsive.
+- ex22: Chuyển đổi giao diện Sáng / Tối bằng biến CSS trong :root, ghi đè bằng class .toi, nút gạt viết bằng JavaScript, màu chuyển mượt bằng transition, có responsive.
+- ex23: Thư viện 6 ảnh danh lam bằng CSS Grid 3 cột, rê chuột phóng to ảnh bằng transform: scale, lớp phủ chú thích bằng linear-gradient, có responsive.
+- ex24: Bảng giá 3 gói khoá học bằng CSS Grid, gói Pro nổi bật bằng viền, translateY và bóng đổ, các thẻ cao bằng nhau, nút thẳng hàng ở đáy, có responsive.
+- ex25: Trang du lịch dùng Bootstrap 6 với Navbar có menu Drawer trên điện thoại và lưới 12 cột hiển thị 3 thẻ địa danh.
+- ex26: Form đăng ký CLB Lập trình Web dùng Bootstrap 6, kiểm tra hợp lệ bằng data-bs-validate và checkValidity(), hiện thông báo kết quả bằng JavaScript.
+- ex27: Trang danh lam thắng cảnh dùng Bootstrap 6 với lưới Card, hộp thoại Dialog đổi nội dung theo nút bấm và Accordion dựng trên &lt;details&gt;.
+- ex28: Trang giới thiệu hành trình du lịch dùng Bootstrap 6 với Carousel trình chiếu 3 ảnh có chú thích và Nav Pills chuyển 3 tab thông tin.
+- ex29: Bảng kết quả học tập dùng Bootstrap 6 với bảng sọc, đầu bảng tối, huy hiệu trạng thái và thanh phân trang đổi trang đang chọn bằng JavaScript.
+- ex30: Bảng điều khiển quản trị dùng Bootstrap 6 với thanh bên cố định 230px, 4 thẻ chỉ số có thanh tiến độ và danh sách tiến độ theo chương.
 
 ## Cài đặt
 
-Bài chỉ dùng HTML, CSS và JavaScript thuần, không cần cài thêm thư viện.
+Bài chỉ dùng HTML, CSS và JavaScript thuần, không cần cài thêm thư viện. Riêng ex25 đến ex30 tải Bootstrap 6 qua CDN nên cần có mạng khi mở.
 
 1. Tải repository về máy:
 
@@ -67,6 +77,26 @@ Bài chỉ dùng HTML, CSS và JavaScript thuần, không cần cài thêm thư 
 ![Bài 19 - Mũi Né](screenshots/ex19.png)
 
 ![Bài 20 - Hiệu ứng ảnh](screenshots/ex20.png)
+
+![Bài 21 - Cổng thông tin Grid Areas](screenshots/ex21.png)
+
+![Bài 22 - Chế độ Tối / Sáng](screenshots/ex22.png)
+
+![Bài 23 - Thư viện ảnh Hover](screenshots/ex23.png)
+
+![Bài 24 - Bảng giá](screenshots/ex24.png)
+
+![Bài 25 - Trang du lịch Bootstrap](screenshots/ex25.png)
+
+![Bài 26 - Form đăng ký CLB](screenshots/ex26.png)
+
+![Bài 27 - Danh lam thắng cảnh](screenshots/ex27.png)
+
+![Bài 28 - Carousel và Tabs](screenshots/ex28.png)
+
+![Bài 29 - Bảng kết quả học tập](screenshots/ex29.png)
+
+![Bài 30 - Admin Dashboard](screenshots/ex30.png)
 
 ## Nguồn ảnh
 
