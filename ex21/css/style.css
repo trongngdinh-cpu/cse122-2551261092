@@ -1,0 +1,147 @@
+:root {
+    --color-red: #C62828;
+    --color-red-dark: #8E0000;
+    --color-white: #FFFFFF;
+    --color-text: #222222;
+    --color-yellow: #FFE08A;
+    --color-border: #DDDDDD;
+    --color-page: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--color-text);
+    background: var(--color-page);
+}
+
+.cong {
+    display: grid;
+    grid-template-columns: 200px 1fr 180px;
+    grid-template-areas:
+        "banner banner banner"
+        "menu main qc";
+    min-height: 100vh;
+}
+
+.banner {
+    grid-area: banner;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 20px;
+    color: var(--color-white);
+    background: var(--color-red) url("../images/Nen_banner.jpg") center / cover no-repeat;
+    background-blend-mode: multiply;
+}
+
+.banner img {
+    width: 80px;
+    height: 80px;
+}
+
+.banner h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.menu {
+    grid-area: menu;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 16px 12px;
+    background: linear-gradient(var(--color-red), var(--color-red-dark));
+}
+
+.menu a {
+    padding: 10px 12px;
+    border-radius: 4px;
+    color: var(--color-white);
+    text-decoration: none;
+}
+
+.menu a:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.noi-dung {
+    grid-area: main;
+    padding: 20px 24px;
+}
+
+.noi-dung h2 {
+    margin-top: 0;
+    color: var(--color-red);
+}
+
+.hop-vang {
+    margin: 0 0 20px;
+    padding: 16px 16px 16px 36px;
+    border-radius: 6px;
+    color: #222222;
+    background: var(--color-yellow);
+}
+
+.hop-trang {
+    padding: 16px;
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    background: var(--color-page);
+}
+
+.hop-trang p {
+    margin: 0 0 10px;
+}
+
+.hop-trang .giua {
+    text-align: center;
+    font-weight: bold;
+}
+
+.qc {
+    grid-area: qc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 10px;
+}
+
+.qc img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    .cong {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .banner h1 {
+        font-size: 20px;
+    }
+
+    .qc {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page: #1E1E1E;
+        --color-text: #EEEEEE;
+        --color-border: #444444;
+    }
+}
