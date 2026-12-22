@@ -56,6 +56,19 @@ Bài chỉ dùng HTML, CSS và JavaScript thuần, không cần cài thêm thư 
 
 2. Mở `exNN/index.html` bằng trình duyệt.
 
+## Hướng dẫn sử dụng
+
+- ex21: Mở trang để xem bố cục 4 vùng. Thu nhỏ cửa sổ dưới 768px, các vùng xếp thành 1 cột.
+- ex22: Bấm nút gạt ở góc phải để chuyển giữa chế độ Sáng và Tối. Dòng cuối trang cho biết chế độ đang bật.
+- ex23: Rê chuột lên từng ảnh để ảnh phóng to, chú thích nằm ở lớp phủ phía dưới ảnh.
+- ex24: Rê chuột lên từng gói để thẻ nhấc lên. Gói Pro luôn được làm nổi bật.
+- ex25: Trên màn hình nhỏ, bấm nút ☰ để mở menu Drawer, bấm × để đóng.
+- ex26: Điền họ tên, mã sinh viên, email rồi bấm "Đăng ký ngay" để xem thông báo. Ô bỏ trống hoặc email sai sẽ bị báo lỗi. Bấm "Nhập lại" để xoá form và ẩn thông báo.
+- ex27: Bấm "Chi tiết" ở mỗi thẻ để mở hộp thoại thông tin của địa danh đó, bấm "Đóng", dấu × hoặc phím Esc để đóng. Bấm tiêu đề trong khối câu hỏi để mở mục tương ứng, mục kia tự đóng.
+- ex28: Bấm mũi tên hoặc chấm chỉ mục để chuyển ảnh, bấm các tab Giới thiệu, Lịch trình, Chi phí để xem nội dung.
+- ex29: Bấm số trang 1, 2, 3 để đổi trang đang chọn. Thu nhỏ cửa sổ để thấy bảng cuộn ngang.
+- ex30: Mở trang để xem bảng điều khiển. Dưới 768px các thẻ chỉ số xếp thành 1 cột.
+
 ## Ảnh chụp màn hình
 
 ![Bài 10 - Form liên hệ](screenshots/ex10.png)
