@@ -77,3 +77,11 @@ header p {
         grid-template-columns: 1fr;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page: #0f172a;
+        --color-text: #e2e8f0;
+        --color-muted: #94a3b8;
+    }
+}
