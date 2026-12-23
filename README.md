@@ -13,7 +13,7 @@ exNN/
 ├── index.html
 ├── css/
 │   └── style.css
-├── js/            (từ ex12)
+├── js/            (nếu đề yêu cầu)
 │   └── script.js
 └── images/        (nếu bài có ảnh)
 ```
@@ -55,6 +55,8 @@ Bài chỉ dùng HTML, CSS và JavaScript thuần, không cần cài thêm thư 
    ```
 
 2. Mở `exNN/index.html` bằng trình duyệt.
+
+   Hoặc chạy `npm start` (cần cài Node.js) để mở cả repository bằng máy chủ cục bộ, rồi vào `/exNN/` trên trình duyệt.
 
 ## Hướng dẫn sử dụng
 

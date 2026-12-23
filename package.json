@@ -1,0 +1,9 @@
+{
+  "name": "cse122-2551261092",
+  "version": "1.0.0",
+  "description": "Bài tập CSE122 - Phát triển ứng dụng Web cơ bản",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
