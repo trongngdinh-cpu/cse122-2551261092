@@ -128,6 +128,11 @@ header p {
     background: var(--color-primary);
 }
 
+.btn:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
 @media (max-width: 768px) {
     .bang-gia {
         grid-template-columns: 1fr;
