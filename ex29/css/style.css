@@ -6,3 +6,7 @@
 .table th {
     white-space: nowrap;
 }
+
+.table tr > :nth-child(n+5) {
+    text-align: center;
+}
