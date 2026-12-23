@@ -82,6 +82,10 @@ body.toi .cong-gat::after {
     transform: translateX(32px);
 }
 
+.cong-gat:hover {
+    filter: brightness(0.92);
+}
+
 .cong-gat:focus-visible {
     outline: 3px solid var(--nhan);
     outline-offset: 3px;
