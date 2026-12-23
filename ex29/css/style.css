@@ -16,3 +16,7 @@
         padding-inline: 0.5rem;
     }
 }
+
+.table td {
+    font-variant-numeric: tabular-nums;
+}
