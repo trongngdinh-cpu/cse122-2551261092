@@ -33,7 +33,7 @@ header p {
     color: var(--color-muted);
 }
 
-.thu-vien {
+.gallery {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
@@ -73,7 +73,7 @@ header p {
 }
 
 @media (max-width: 768px) {
-    .thu-vien {
+    .gallery {
         grid-template-columns: 1fr;
     }
 }
