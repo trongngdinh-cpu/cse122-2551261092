@@ -11,4 +11,12 @@
     .carousel-item img {
         height: 220px;
     }
+
+    .carousel-item h5 {
+        font-size: 1rem;
+    }
+
+    .carousel-item p {
+        font-size: 0.875rem;
+    }
 }
