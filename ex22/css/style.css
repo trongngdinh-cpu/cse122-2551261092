@@ -132,3 +132,15 @@ body.toi .cong-gat::after {
         font-size: 22px;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    body,
+    .thanh-dau,
+    .cong-gat,
+    .cong-gat::after,
+    .the,
+    .the h2,
+    .chan-trang {
+        transition: none;
+    }
+}
