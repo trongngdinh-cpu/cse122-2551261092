@@ -36,7 +36,7 @@ header p {
     color: var(--color-muted);
 }
 
-.bang-gia {
+.pricing {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
@@ -134,7 +134,7 @@ header p {
 }
 
 @media (max-width: 768px) {
-    .bang-gia {
+    .pricing {
         grid-template-columns: 1fr;
     }
 
