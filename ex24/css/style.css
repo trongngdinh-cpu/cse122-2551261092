@@ -160,3 +160,10 @@ header p {
         color: #c7d2fe;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .plan,
+    .btn {
+        transition: none;
+    }
+}
