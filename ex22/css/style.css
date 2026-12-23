@@ -28,7 +28,7 @@ body {
     transition: background-color 0.4s ease, color 0.4s ease;
 }
 
-.khung {
+.page {
     max-width: 960px;
     margin: 0 auto;
 }
@@ -91,7 +91,7 @@ body.toi .cong-gat::after {
     outline-offset: 3px;
 }
 
-.luoi-the {
+.cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
@@ -117,14 +117,14 @@ body.toi .cong-gat::after {
     margin: 0;
 }
 
-.chan-trang {
+.page-footer {
     padding-top: 16px;
     border-top: 1px solid var(--vien);
     transition: border-color 0.4s ease;
 }
 
 @media (max-width: 768px) {
-    .luoi-the {
+    .cards {
         grid-template-columns: 1fr;
     }
 
@@ -140,7 +140,7 @@ body.toi .cong-gat::after {
     .cong-gat::after,
     .the,
     .the h2,
-    .chan-trang {
+    .page-footer {
         transition: none;
     }
 }

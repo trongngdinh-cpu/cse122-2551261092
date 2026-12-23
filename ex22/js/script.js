@@ -1,5 +1,5 @@
 const toggle = document.querySelector('.cong-gat');
-const modeText = document.querySelector('#che-do');
+const modeText = document.querySelector('#mode-name');
 
 toggle.addEventListener('click', () => {
     const isDark = document.body.classList.toggle('toi');
