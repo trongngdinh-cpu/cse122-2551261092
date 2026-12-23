@@ -6,3 +6,7 @@
 .check + label {
     cursor: pointer;
 }
+
+textarea.form-control {
+    resize: vertical;
+}
