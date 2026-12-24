@@ -21,3 +21,7 @@
         font-size: 0.875rem;
     }
 }
+
+.tab-content {
+    min-height: 5.5rem;
+}
