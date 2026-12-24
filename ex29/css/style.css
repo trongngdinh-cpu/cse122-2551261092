@@ -7,10 +7,6 @@
     white-space: nowrap;
 }
 
-.table tr > :nth-child(n+5) {
-    text-align: center;
-}
-
 @media (max-width: 576px) {
     .container {
         padding-inline: 0.5rem;
@@ -19,8 +15,4 @@
 
 .table td {
     font-variant-numeric: tabular-nums;
-}
-
-.badge {
-    min-width: 4.5rem;
 }
