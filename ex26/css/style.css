@@ -10,3 +10,7 @@
 textarea.form-control {
     resize: vertical;
 }
+
+select.form-control {
+    cursor: pointer;
+}
