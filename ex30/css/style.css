@@ -32,3 +32,7 @@
 .list-group-item {
     gap: 0.75rem;
 }
+
+.sidebar .nav-link {
+    transition: background-color 0.2s ease;
+}
