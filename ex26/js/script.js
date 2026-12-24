@@ -11,7 +11,7 @@ form.addEventListener('submit', (e) => {
     const studentId = form.maSv.value.trim();
     const className = form.lop.value;
     const skill = form.kn.value;
-    result.textContent = `Đăng ký thành công: ${name} (${studentId} – ${className}) | Kỹ năng: ${skill}`;
+    result.textContent = `Đăng ký thành công: ${name} (${studentId} - ${className}) | Kỹ năng: ${skill}`;
     result.classList.remove('d-none');
 });
 
