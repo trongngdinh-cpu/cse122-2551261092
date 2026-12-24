@@ -20,3 +20,7 @@
 .table td {
     font-variant-numeric: tabular-nums;
 }
+
+.badge {
+    min-width: 4.5rem;
+}
