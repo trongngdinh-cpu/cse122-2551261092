@@ -145,3 +145,8 @@ body.toi .cong-gat::after {
         transition: none;
     }
 }
+
+::selection {
+    color: var(--nen);
+    background: var(--nhan);
+}
